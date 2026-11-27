@@ -1,68 +1,46 @@
-# Pie
-<table width="50%">
+
+<table>
 <tr>
-<td align="center" height="150">
+<td width="60%" align="center">
 
-<br><br>
+<img src="YOUR-MAIN-IMAGE-URL" width="100%">
 
-<img
-src="https://files.catbox.moe/c5lfj8.webp" Width="20%" />
+</td>
+<td width="40%">
 
-' I'll 
-&nbsp; &nbsp;&nbsp;love you &nbsp; &nbsp;forever '  ♡
+<table>
+<tr>
+<td align="center">
 
- <img
-src="https://files.catbox.moe/5ksv0h.png" Width="70%" />
-      
+<img src="YOUR-IMAGE-1" width="100%">
+
+### favorites
+harlequin · ninjago
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+<img src="YOUR-IMAGE-2" width="100%">
+
+### about me
+cy · he/they · 16
+
+</td>
+</tr>
+<tr>
+<td align="center">
+
+<img src="YOUR-IMAGE-3" width="100%">
+
+### interests
+art · games · fandoms
+
 </td>
 </tr>
 </table>
 
-<br>
-<div align="center">
-<img
-src="https://files.catbox.moe/28uesx.webp" Width="20%" />
- <div align="center">
-  
- $\color{#545242}{\textsf{♡}}$ <br>
-
-<br><br>
-<table width="70%">
-<tr>
-<td align="center" height="30">
-<details>
-<summary>oomfs</summary>
-<div align="center">
-<img
-src="https://files.catbox.moe/fdo76r.webp" Width="50%" />
-nadi  ,  yuti  ,  megg , timey / Eli , rosie , moony  , clover ,  crystal , xie , kitkat  ,  ash|
-</details
-</td>
-</tr>
-</table>
-
-<table width="70%">
-<tr>
-<td align="center" height="30">
-<details>
-<summary>hvy/kins & fictkins</summary>
-  <div align="center">
-<img
-src="https://files.catbox.moe/fdo76r.webp" Width="50%" />
-     ' I genuinely autoblock someone who has the same fictkin , heavy kin |[  feels uncomfortable somehow. ]
-
-
-Fictkin 
-| Pierrot | Monika |
-
-
-Heavy Kin 
-|  arin , | apple white ,  Denji , tamaki suoh ,  Ai Hoshino . |
-
-
-Kin 
-| Lloyd , white lily cookie , ragatha  ,  rainbow dash |
-</details
 </td>
 </tr>
 </table>
