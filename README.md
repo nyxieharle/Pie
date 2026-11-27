@@ -14,7 +14,7 @@
 
 <img src="YOUR-IMAGE-1" width="100%">
 
-$\color{#303030}{\textsf{favorite}}$ <br>
+$\color{#72211F}{\textsf{favorite}}$ <br>
 harlequin · ninjago
 
 </td>
@@ -24,7 +24,7 @@ harlequin · ninjago
 
 <img src="YOUR-IMAGE-2" width="100%">
 
-$\color{#303030}{\textsf{ABOUT ME}}$ <br>
+$\color{#72211F}{\textsf{ABOUT ME}}$ <br>
 
 cy · he/they · 16
 
@@ -35,7 +35,7 @@ cy · he/they · 16
 
 <img src="YOUR-IMAGE-3" width="100%">
 
-$\color{#303030}{\textsf{interests}}$ <br>
+$\color{#72211F}{\textsf{interests}}$ <br>
 art · games · fandoms
 
 </td>
