@@ -24,7 +24,7 @@ src="https://files.catbox.moe/5ksv0h.png" Width="70%" />
 src="https://files.catbox.moe/28uesx.webp" Width="20%" />
  <div align="center">
   
- $\color{#437257}{\textsf{toxic famous dni}}$ <br>
+ $\color{#545242}{\textsf{toxic famous dni}}$ <br>
 
 <br><br>
 <table width="70%">
