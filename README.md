@@ -14,17 +14,18 @@
 
 <img src="YOUR-IMAGE-1" width="100%">
 
-### favorites
+$\color{#303030}{\textsf{favorite}}$ <br>
 harlequin · ninjago
 
 </td>
-</tr>
+</tr> 
 <tr>
 <td align="center">
 
 <img src="YOUR-IMAGE-2" width="100%">
 
-### about me
+$\color{#303030}{\textsf{ABOUT ME}}$ <br>
+
 cy · he/they · 16
 
 </td>
@@ -34,7 +35,7 @@ cy · he/they · 16
 
 <img src="YOUR-IMAGE-3" width="100%">
 
-### interests
+$\color{#303030}{\textsf{interests}}$ <br>
 art · games · fandoms
 
 </td>
